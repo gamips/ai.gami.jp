@@ -1391,7 +1391,12 @@ export const insights = [
           "期限：［合意した期限／未確認］",
           "根拠：［元の発言やメモの該当箇所］",
           "確認が必要な点：［誰に、何を確かめるか］"
-        ]
+        ],
+        "link": {
+          "label": "作業整理シートを開く（TXT・記入例付き）",
+          "href": "/assets/files/insights/ai-meeting-action-items-template/action-items-worksheet.txt",
+          "external": true
+        }
       },
       {
         "id": "study-session-example",
@@ -1424,7 +1429,7 @@ export const insights = [
       }
     ],
     "publishedAt": "2026-09-21",
-    "updatedAt": "2026-09-21",
+    "updatedAt": "2026-11-30",
     "dateLabel": "2026.09.21"
   },
   {
