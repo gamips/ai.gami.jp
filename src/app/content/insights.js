@@ -674,7 +674,7 @@ export const insights = [
     "path": "/insights/ai-image-alt-text-template",
     "category": "AI Web制作",
     "publishedAt": "2026-10-30",
-    "updatedAt": "2026-10-30",
+    "updatedAt": "2026-12-02",
     "dateLabel": "2026.10.30",
     "title": "AIで画像の代替テキストを作る｜用途を伝える確認メモ",
     "description": "AIで画像の代替テキストを作るときは、画像だけでなく、掲載箇所や周りの文章、リンク先も渡します。コピーして使える4つの欄と架空の椅子の例で、案を確認する方法を紹介します。",
@@ -710,7 +710,12 @@ export const insights = [
         "items": [
           "商品紹介で使う：見出しは「椅子A」。写真にリンクはなく、本文には色や肘掛けの説明がない。形と色を伝える目的で、案「青い座面と背もたれの、肘掛けのない椅子」を採用する。「座り心地のよい布製の椅子」という案は、写真で確認できない内容を含むため採用しない。",
           "読み物の飾りに使う：「休憩時間の過ごし方」という記事で、雰囲気を添えるためだけに置く。写真にリンクはなく、本文も椅子の特徴を説明していない。この掲載意図を担当者が確認し、alt=\"\"を採用する。alt属性自体は省略しない。"
-        ]
+        ],
+        "link": {
+          "label": "同じ椅子の写真で代替テキストを練習する",
+          "href": "/assets/files/insights/ai-image-alt-text-template/practice.html",
+          "external": true
+        }
       },
       {
         "id": "review-in-page",
