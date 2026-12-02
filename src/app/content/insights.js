@@ -741,7 +741,7 @@ export const insights = [
     "path": "/insights/ai-internal-faq-editing-template",
     "category": "AI活用",
     "publishedAt": "2026-10-24",
-    "updatedAt": "2026-10-24",
+    "updatedAt": "2026-12-03",
     "dateLabel": "2026.10.24",
     "title": "AIで社内FAQを作る｜質問をまとめる前の確認メモ",
     "description": "AIで社内FAQを作る前に、質問の言い換え、回答が同じになる条件、元資料、FAQ案や確認先を整理する4つの欄です。架空の会議室予約ルールと4件の質問で、まとめる・分ける・保留する例を紹介します。",
@@ -758,7 +758,11 @@ export const insights = [
           "回答が同じになる条件：［対象者／時期／利用場面など、答えが変わる条件］",
           "回答の元資料：［資料名／版・日付／該当箇所］",
           "FAQ案または確認先：［まとめる・分ける・保留の判断／質問と回答の案、または確認したい点と担当］"
-        ]
+        ],
+        "link": {
+          "label": "社内資料の新旧を比べる練習",
+          "href": "/insights/ai-document-version-comparison-checklist/"
+        }
       },
       {
         "id": "fictional-rules-and-questions",
