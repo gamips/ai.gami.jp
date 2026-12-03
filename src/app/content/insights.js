@@ -607,7 +607,7 @@ export const insights = [
     "path": "/insights/ai-translation-glossary-template",
     "category": "AI活用",
     "publishedAt": "2026-10-31",
-    "updatedAt": "2026-10-31",
+    "updatedAt": "2026-12-04",
     "dateLabel": "2026.10.31",
     "title": "AIで翻訳する前に、用語の訳し方をそろえる",
     "description": "AIで短い案内文を翻訳する前に、用語の意味や指定表記を4つの欄に整理します。架空の日英翻訳の例で、原文と翻訳案を比べ、用語や番号、時刻を確認する方法を紹介します。",
@@ -625,13 +625,23 @@ export const insights = [
         "id": "glossary-four-fields",
         "title": "用語を4つの欄に整理する",
         "paragraphs": [
-          "用語ごとに、次の4欄を埋めます。訳語が決まっていない場合は推測で確定せず、確認したい点を残してください。"
+          "用語ごとに、次の4欄を埋めます。訳語が決まっていない場合は推測で確定せず、確認したい点を残してください。用語表を表計算ソフトで開き、2行目から用語を書きます。"
         ],
         "items": [
           "原語・固有名詞：［原文にある言葉や名称］",
           "今回の意味・使う場面：［何を指すか／どこで使うか］",
           "使う訳語・残す表記：［指定する訳語／原文どおり残す名称や番号］",
           "確認元・未確認点：［既存資料や担当者／まだ決まっていない点］"
+        ],
+        "links": [
+          {
+            "label": "翻訳用の用語表（空欄版・TSV）",
+            "href": "/assets/files/insights/ai-translation-glossary-template/translation-glossary.tsv"
+          },
+          {
+            "label": "翻訳用の用語表（架空の記入例・TSV）",
+            "href": "/assets/files/insights/ai-translation-glossary-template/translation-glossary-example.tsv"
+          }
         ]
       },
       {
