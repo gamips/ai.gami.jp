@@ -1024,7 +1024,12 @@ export const insights = [
           "この例で別の担当者が手順をたどると、③で請求月のフォルダが見つからず止まりました。「フォルダがなければ、年月の名前で作成する」という操作が抜けていたためです。",
           "そこで③の前に、フォルダの有無を確認し、なければ作成する分岐を追加します。もう一度たどって保存後のPDFまで確認できたら、「確認：担当A／2026年10月13日／第2版／フォルダ作成を追記」と記録します。",
           "見直しでは、文章の読みやすさに加え、途中で判断に迷う箇所や、メモにない操作が必要になる箇所を探します。業務が変わったら、該当する手順と版を更新してください。"
-        ]
+        ],
+        "link": {
+          "label": "手順を試す確認メモを開く（TXT・記入例付き）",
+          "href": "/assets/files/insights/ai-work-procedure-template/procedure-walkthrough-note.txt",
+          "external": true
+        }
       },
       {
         "id": "organize-existing-documents",
@@ -1039,7 +1044,7 @@ export const insights = [
       }
     ],
     "publishedAt": "2026-10-13",
-    "updatedAt": "2026-10-13",
+    "updatedAt": "2026-12-07",
     "dateLabel": "2026.10.13"
   },
   {
