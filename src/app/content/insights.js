@@ -954,7 +954,12 @@ export const insights = [
           "使い方：画面の操作手順を尋ねる質問を含む。価格だけを尋ねる質問は含まない。",
           "複数の用件：それぞれが基準に当てはまれば複数分類を付け、用件ごとの根拠を残す。",
           "迷う例：「請求書について確認したい」だけでは料金か操作か決めず、人の確認に回す。"
-        ]
+        ],
+        "link": {
+          "label": "架空の問い合わせ4通で分類を練習する",
+          "href": "/assets/files/insights/ai-inquiry-classification-checklist/practice.html",
+          "external": true
+        }
       },
       {
         "id": "retest-the-same-example",
@@ -970,7 +975,7 @@ export const insights = [
       }
     ],
     "publishedAt": "2026-10-15",
-    "updatedAt": "2026-10-15",
+    "updatedAt": "2026-12-08",
     "dateLabel": "2026.10.15"
   },
   {
