@@ -395,7 +395,7 @@ export const pageSeoByPath = {
   },
   "/concept": {
     path: "/concept",
-    lastModified: "2026-09-22",
+    lastModified: "2026-12-10",
     fallbackHeading: "AI Base, Human Craft.",
     fallbackSections: conceptIdeas.map(({ title, description }) => ({ title, body: description })),
     title: "Concept | 生成AI導入支援とAI開発の進め方 | GAMI",

@@ -117,7 +117,7 @@ function ConceptFlowGraphic() {
         }
       `}</style>
 
-      <div className="w-full py-4 md:py-6" role="img" aria-label="Traditional process and GAMI agile loop comparison">
+      <div className="w-full py-4 md:py-6" role="img" aria-label="開発工程の比較。既存の工程は企画、設計、開発、公開の順。GAMIは企画後、AIで土台をつくり、人が品質を整えて公開します。公開後も改善を重ねます。">
         <div className="mb-24 md:mb-28">
           <h3
             className="concept-fade-in-up mb-14 text-center text-[10px] font-medium uppercase tracking-[0.3em] text-zinc-400 md:text-[11px]"
