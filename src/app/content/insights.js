@@ -1668,7 +1668,7 @@ export const insights = [
     path: "/insights/ai-customer-reply-template",
     category: "AI活用",
     publishedAt: "2026-09-06",
-    updatedAt: "2026-10-17",
+    updatedAt: "2026-12-09",
     dateLabel: "2026.09.06",
     title: "AIで問い合わせ返信を下書きする｜記入式テンプレート",
     description:
@@ -1722,6 +1722,11 @@ export const insights = [
           "お問い合わせありがとうございます。Webページの更新について、来週までをご希望とのことですね。対応できるか確認するため、ご希望の日付と、更新するページ・内容をお知らせいただけますか。あわせて、原稿や画像の準備状況も教えてください。内容と作業予定を確認したうえで、対応の可否とスケジュールをご案内します。",
           "この案では、希望日を納品の確約に変えていません。「明日回答します」のような、確認していない回答期限も足さず、次に必要な情報を尋ねています。",
         ],
+        link: {
+          label: "返信の下書きメモ（TXT）を開く",
+          href: "/assets/files/insights/ai-customer-reply-template/reply-draft-worksheet.txt",
+          external: true,
+        },
       },
       {
         id: "review-before-send",
