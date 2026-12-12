@@ -1660,7 +1660,7 @@ export const insights = [
     path: "/insights/saas-or-custom-system-checklist",
     category: "業務システム",
     publishedAt: "2026-09-08",
-    updatedAt: "2026-09-08",
+    updatedAt: "2026-12-12",
     dateLabel: "2026.09.08",
     title: "既存SaaSか独自開発か｜6つの欄で業務を比べる",
     description:
@@ -1690,6 +1690,11 @@ export const insights = [
           "変更担当：［業務ルールを決める人／設定変更や開発をする人］",
           "保守・費用：［初期費用と利用料／変更・保守の担当と費用／終了時のデータ移行］",
         ],
+        link: {
+          label: "6つの欄の比較シートを開く（TXT）",
+          href: "/assets/files/insights/saas-or-custom-system-checklist/comparison-worksheet.txt",
+          external: true,
+        },
       },
       {
         id: "purchase-approval-example",
