@@ -2039,7 +2039,7 @@ export const insights = [
     path: "/insights/chatgpt-workplace-adoption-checklist",
     category: "AI活用",
     publishedAt: "2026-09-04",
-    updatedAt: "2026-10-16",
+    updatedAt: "2026-12-13",
     dateLabel: "2026.09.04",
     title: "ChatGPTが社内で使われない理由｜定着を確認する7項目",
     description:
@@ -2099,6 +2099,14 @@ export const insights = [
           label: "AI導入前に整理する5項目を見る",
           href: "/insights/ai-introduction-support/",
         },
+      },
+      {
+        id: "example-find-the-input-template",
+        title: "棚卸し報告の入力例を、毎週使うシートに置く",
+        paragraphs: [
+          "たとえば、倉庫の担当者が毎週、棚卸しの結果をChatGPTで報告文にまとめるとします。品目と数量をどう入力するか思い出せず、報告のたびに研修資料から入力例を探しています。",
+          "棚卸しシートの品目・数量欄のそばに、入力例へのリンクを置きます。翌週は、担当者がシートから自分で入力例を開き、下書きを作れるか試します。確認する人は、報告文の品目と数量をシートと照らし合わせます。",
+        ],
       },
       {
         id: "measure-work-not-logins",
