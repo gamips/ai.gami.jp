@@ -425,7 +425,7 @@ export const insights = [
     "path": "/insights/ai-json-output-checklist",
     "category": "AI活用",
     "publishedAt": "2026-11-07",
-    "updatedAt": "2026-11-07",
+    "updatedAt": "2026-12-14",
     "dateLabel": "2026.11.07",
     "title": "AIが作ったJSONを確認する｜構文・項目・原文を比べる練習セット",
     "description": "AIが作ったJSONを業務ツールへ渡す前に、構文、必須項目と型、原文との一致を分けて確認します。架空の依頼文、4つのJSON例、JSON Schemaを使う練習セットです。",
@@ -448,6 +448,14 @@ export const insights = [
           "href": "/assets/files/insights/ai-json-output-checklist/source.txt",
           "external": true
         }
+      },
+      {
+        "id": "fix-a-trailing-comma",
+        "title": "末尾のカンマで読み込めない例",
+        "paragraphs": [
+          "数量だけを抜き出した {\"quantity\": 3,} は、末尾にカンマがあるため読み込めません。カンマを取ると {\"quantity\": 3} になり、JSONとして読み込めます。",
+          "この例には、依頼に必要な識別番号と納品日がまだありません。次の4例で、読み込んだ後の項目と値を確認します。"
+        ]
       },
       {
         "id": "json-examples",
