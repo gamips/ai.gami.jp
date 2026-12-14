@@ -525,7 +525,7 @@ export const insights = [
     "path": "/insights/ai-pdf-extraction-checklist",
     "category": "AI活用",
     "publishedAt": "2026-11-04",
-    "updatedAt": "2026-11-04",
+    "updatedAt": "2026-12-15",
     "dateLabel": "2026.11.04",
     "title": "AIでPDFの表を読み取った後に｜原本と照合する練習セット",
     "description": "AIでPDFから取り出した表を、ページ・行・項目ごとに原本と比べる練習セットです。架空の2ページPDF、正解CSV、照合用TSVを使い、見出しの混入、数量の取り違え、単位の変更を確認します。",
@@ -574,6 +574,18 @@ export const insights = [
           "href": "/assets/files/insights/ai-pdf-extraction-checklist/check.tsv",
           "external": true
         }
+      },
+      {
+        "id": "practice-extraction",
+        "link": {
+          "label": "抽出結果の練習用CSVを開く",
+          "href": "/assets/files/insights/ai-pdf-extraction-checklist/practice.csv",
+          "external": true
+        },
+        "paragraphs": [
+          "練習用CSVには、原本と違うところが3か所あります。PDFと見比べて、余分な行と誤った値を照合用TSVに記録してください。答えは次の節で確認できます。"
+        ],
+        "title": "練習問題：抽出した表を原本と比べる"
       },
       {
         "id": "deliberate-errors",
