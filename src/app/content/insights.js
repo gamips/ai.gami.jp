@@ -1382,7 +1382,12 @@ export const insights = [
           "希望：［変えたい文言や動き］",
           "残す部分：［今回変えない内容や見た目］",
           "確認方法：［何を見て、どう操作して確かめるか］"
-        ]
+        ],
+        "link": {
+          "external": true,
+          "label": "空欄の修正依頼メモTXTを開く",
+          "href": "/assets/files/insights/ai-website-change-request-template/template.txt"
+        }
       },
       {
         "id": "button-label-example",
@@ -1412,7 +1417,7 @@ export const insights = [
       }
     ],
     "publishedAt": "2026-09-27",
-    "updatedAt": "2026-09-27",
+    "updatedAt": "2026-12-16",
     "dateLabel": "2026.09.27"
   },
   {
