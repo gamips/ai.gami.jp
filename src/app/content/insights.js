@@ -1987,7 +1987,7 @@ export const insights = [
     path: "/insights/sodatsu-mitsumori-case-study",
     category: "開発事例",
     publishedAt: "2026-09-05",
-    updatedAt: "2026-09-05",
+    updatedAt: "2026-12-18",
     dateLabel: "2026.09.05",
     title: "AI見積書システム「育つ見積」の開発事例",
     description:
@@ -2015,6 +2015,11 @@ export const insights = [
           "使う人は、見積依頼の文章や資料を入力します。AIはその内容を読み取り、明細、工数、金額の最初の案を整理します。",
           "AIの案は完成品ではありません。次の確認へ進むための下書きとして、人が見やすい形に並べます。",
         ],
+        link: {
+          label: "メールと添付Excelから見積案を作る例を見る",
+          href: "https://sodatsu-mitsumori.net/use-cases/email-to-estimate-draft/?utm_source=ai.gami.jp&utm_medium=referral&utm_campaign=gami_case_mail_intake_2026",
+          external: true,
+        },
         image: {
           src: "/assets/images/insights/sodatsu-mitsumori/athanor-input.png",
           alt: "育つ見積で見積依頼の文章を入力し、生成内容を調整する画面",
