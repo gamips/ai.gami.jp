@@ -1080,7 +1080,7 @@ export const pageSeoByPath = {
   },
   "/contact": {
     path: "/contact",
-    lastModified: "2026-10-01",
+    lastModified: "2026-12-22",
     fallbackHeading: "AI導入・AI開発のご相談",
     title: "Contact | AI導入相談・AI開発相談 | GAMI",
     description:
