@@ -979,6 +979,12 @@ export const insights = [
           "確認表に採用・不採用と理由を記録し、採用した変更だけを作業用の表へ反映します。この例なら、変更するのは1行目の会社名と2行目の部署名だけです。",
           "反映後は行数が6行のままか、管理番号が「0012」か、4行目の担当者が空欄かを元の表と比べます。5・6行目が両方残り、採用していない項目が変わっていないことも確認してください。表の整理を日々の業務に組み込むなら、表記ルールと人が確認する流れを一緒に整えます。"
         ],
+        "links": [
+          {
+            "label": "育つ見積で登録済みの取引先名を見積書の宛先に再利用する例",
+            "href": "https://sodatsu-mitsumori.net/features/recipient-autocomplete/?utm_source=ai.gami.jp&utm_medium=referral&utm_campaign=gami_table_recipient_202612"
+          }
+        ],
         "link": {
           "label": "業務に合わせたAIツール開発の支援を見る",
           "href": "/services/ai-saas/"
@@ -986,7 +992,7 @@ export const insights = [
       }
     ],
     "publishedAt": "2026-10-18",
-    "updatedAt": "2026-11-26",
+    "updatedAt": "2026-12-22",
     "dateLabel": "2026.10.18"
   },
   {
