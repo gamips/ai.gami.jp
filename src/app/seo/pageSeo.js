@@ -964,7 +964,7 @@ export const pageSeoByPath = {
   },
   "/price": {
     path: "/price",
-    lastModified: "2026-10-28",
+    lastModified: "2026-12-23",
     fallbackHeading: "AI導入支援・AI開発の料金",
     fallbackDescription: pricingIntroLines.join(""),
     fallbackLabel: "PRICE",
@@ -979,7 +979,7 @@ export const pageSeoByPath = {
           title: service.item.name,
           paragraphs: [plan.fee, plan.lead, plan.description],
           items: plan.approachItems,
-          link: { label: "サービス詳細を見る", href: `${servicePath}/` },
+          link: { label: serviceSummaries[plan.slug].detailLinkLabel, href: `${servicePath}/` },
         };
       }),
       ...monthlyModelPoints.map((point) => ({

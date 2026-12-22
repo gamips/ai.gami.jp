@@ -4,7 +4,7 @@ export const pricingIntroLines = [
   "そのため料金は、柔軟に戦略を組み替えやすい月単位契約を基本にしています。",
 ];
 
-/** @type {Array<{ slug: import('./services').ServiceSlug, fee: string, secondaryFee?: string, lead: string, description: string, approachItems?: string[] }>} */
+/** @type {Array<{ slug: import('./services').ServiceCategorySlug, fee: string, secondaryFee?: string, lead: string, description: string, approachItems?: string[] }>} */
 export const pricePlans = [
   {
     slug: "ai-saas",

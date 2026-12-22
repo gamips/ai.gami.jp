@@ -5,6 +5,7 @@ import { PageSeo } from "../components/PageSeo";
 import { ScrollToTopLink } from "../components/ScrollToTopLink";
 import { ScrollReveal } from "../components/ScrollReveal";
 import { getServiceBySlug } from "../content/services";
+import { serviceSummaries } from "../content/serviceSummaries.js";
 import { pricingIntroLines, pricePlans, monthlyModelPoints, projectNotes } from "../content/pricing.js";
 
 function formatDescriptionWithSentenceBreaks(text: string) {
@@ -88,7 +89,7 @@ export function Price() {
                           to={service.path}
                           className="inline-flex items-center gap-2 font-medium text-cyan-500 transition-colors hover:text-cyan-600"
                         >
-                          サービス詳細を見る
+                          {serviceSummaries[plan.slug].detailLinkLabel}
                           <ArrowRight size={18} />
                         </ScrollToTopLink>
                       </div>
