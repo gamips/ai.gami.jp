@@ -1916,7 +1916,7 @@ export const insights = [
     path: "/insights/rag-document-inventory-checklist",
     category: "AI導入",
     publishedAt: "2026-09-05",
-    updatedAt: "2026-10-09",
+    updatedAt: "2026-12-24",
     dateLabel: "2026.09.05",
     title: "RAG導入前の社内資料整理｜棚卸しチェックリスト",
     description:
@@ -1983,6 +1983,12 @@ export const insights = [
           "読める人：閲覧してよい人や部署の範囲",
           "読み取り確認：文字や表を正しく取り出せるか",
           "答えられる質問：その資料で答えられる代表的な問い",
+        ],
+        links: [
+          {
+            label: "社内資料の棚卸し表（空欄版・TSV）",
+            href: "/assets/files/insights/rag-document-inventory-checklist/inventory.tsv",
+          },
         ],
         link: {
           label: "AI × SaaSの支援内容を見る",
