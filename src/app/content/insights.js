@@ -2288,7 +2288,7 @@ export const insights = [
     path: "/insights/ai-introduction-support",
     category: "AI導入",
     publishedAt: "2026-09-04",
-    updatedAt: "2026-11-20",
+    updatedAt: "2026-12-25",
     dateLabel: "2026.09.04",
     title: "AI導入支援とは？小さく始めるための5つの整理",
     description:
@@ -2303,6 +2303,10 @@ export const insights = [
           "生成AIは、文章作成、情報整理、問い合わせ対応、社内資料の検索など、幅広い仕事に使えます。ただし、使える機能が多いほど、最初の一歩は決めにくくなります。",
           "AI導入支援では、今の仕事を確認し、AIに任せる作業と人が判断する作業を分けます。使う人、入力する情報、確認方法まで決めることで、試したまま終わらない運用へつなげます。",
         ],
+        link: {
+          label: "AIが作った見積案を人が確認する事例を見る",
+          href: "/insights/sodatsu-mitsumori-case-study/",
+        },
       },
       {
         id: "five-things",
