@@ -683,7 +683,7 @@ export const pageSeoByPath = {
   },
   "/services/ai-saas": {
     path: "/services/ai-saas",
-    lastModified: "2026-11-01",
+    lastModified: "2026-12-26",
     fallbackHeading: "AI導入支援から業務システム開発まで",
     title: "AI × SaaS / AI × DX | AI導入支援・RAG・業務システム開発 | GAMI",
     description:
@@ -741,6 +741,10 @@ export const pageSeoByPath = {
           {
             label: "既存SaaSと独自開発を比べる6つの欄を見る",
             href: "/insights/saas-or-custom-system-checklist/",
+          },
+          {
+            label: "AIの試作から本番に進む条件を見る",
+            href: "/insights/ai-prototype-acceptance-checklist/",
           },
         ],
         link: {

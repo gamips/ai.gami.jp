@@ -265,6 +265,10 @@ export const services: ServiceContent[] = [
             label: "既存SaaSと独自開発を比べる6つの欄を見る",
             href: "/insights/saas-or-custom-system-checklist/",
           },
+          {
+            label: "AIの試作から本番に進む条件を見る",
+            href: "/insights/ai-prototype-acceptance-checklist/",
+          },
         ],
       },
       {
