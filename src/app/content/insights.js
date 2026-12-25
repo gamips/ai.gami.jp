@@ -64,7 +64,7 @@ export const insights = [
     "path": "/insights/ai-document-version-comparison-checklist",
     "category": "AI活用",
     "publishedAt": "2026-11-16",
-    "updatedAt": "2026-11-16",
+    "updatedAt": "2026-12-25",
     "dateLabel": "2026.11.16",
     "title": "社内資料の新旧をAIで比較する練習問題",
     "description": "架空の備品申請ルールの旧版と新版を使い、AIが見つけた変更点を原文と照合する練習です。2つの資料と4項目の解答例を使えます。",
@@ -118,6 +118,12 @@ export const insights = [
         "title": "更新後の資料を社内で使うには",
         "paragraphs": [
           "社内資料をもとに質問に答えるAIでも、新旧どちらのルールを参照するかで答えが変わります。資料を更新した後は、たとえば「5,000円の備品にも見積書が必要か」と尋ね、回答と参照した版を確かめます。"
+        ],
+        "links": [
+          {
+            "label": "育つ見積で、以前の共有ページから見積書の改訂版を開く手順",
+            "href": "https://sodatsu-mitsumori.net/features/share-and-compliance/?utm_source=ai.gami.jp&utm_medium=referral&utm_campaign=gami_quote_revision_202612"
+          }
         ],
         "link": {
           "label": "RAG・社内AIチャットボットの構築支援を見る",
