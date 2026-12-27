@@ -54,7 +54,7 @@ export function Services() {
                         </h2>
 
                         <p className="text-xl text-zinc-600 leading-relaxed mb-10">
-                          {service.overviewDescription}
+                          {serviceSummaries[service.slug].listDescription ?? service.overviewDescription}
                         </p>
 
                         <ul className="border-t border-zinc-200 mb-10">

@@ -422,11 +422,11 @@ export const pageSeoByPath = {
   },
   "/services": {
     path: "/services",
-    lastModified: "2026-11-15",
+    lastModified: "2026-12-28",
     fallbackHeading: "生成AI導入支援・AI開発サービス",
     fallbackSections: Object.values(serviceSummaries).map((service) => ({
       title: service.titleLines.join(" / "),
-      body: service.overviewDescription,
+      body: service.listDescription ?? service.overviewDescription,
       items: service.homeBullets,
       link: { label: service.detailLinkLabel, href: service.path },
     })),

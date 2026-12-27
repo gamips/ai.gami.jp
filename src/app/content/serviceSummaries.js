@@ -4,6 +4,7 @@
  * @property {string} detailLinkLabel
  * @property {[string, string?]} titleLines
  * @property {string} overviewDescription
+ * @property {string} [listDescription]
  * @property {[string, string]} homeDescriptionLines
  * @property {[string, string, string]} homeBullets
  */
@@ -13,6 +14,8 @@ export const serviceSummaries = {
   "ai-saas": {
     path: "/services/ai-saas/",
     detailLinkLabel: "AI導入支援・業務システム開発を見る",
+    listDescription:
+      "生成AIの導入支援では、問い合わせへの返信や資料作成など、どの作業をAIに任せるかを一緒に整理します。業務システムの開発では、社内の手順に合わせて管理画面や承認の仕組みを作ります。",
     titleLines: ["AI × SaaS", "AI × DX"],
     homeDescriptionLines: [
       "自社専用の管理システムをAIで高速開発。",
