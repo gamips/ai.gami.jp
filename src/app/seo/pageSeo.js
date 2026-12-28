@@ -3,7 +3,7 @@ import { featuredNews, newsItems } from "../content/news.js";
 import { pricingIntroLines, pricePlans, monthlyModelPoints, projectNotes } from "../content/pricing.js";
 import { companyInfo } from "../content/company.js";
 import { conceptIdeas } from "../content/concept.js";
-import { serviceSummaries } from "../content/serviceSummaries.js";
+import { salesFollowUpExample, serviceSummaries } from "../content/serviceSummaries.js";
 import { contactIntro } from "../content/contact.js";
 
 export const SITE_NAME = "GAMI";
@@ -789,7 +789,7 @@ export const pageSeoByPath = {
   "/services/ai-marketing": {
     path: "/services/ai-marketing",
     fallbackHeading: "AIマーケティングとAIサポート",
-    lastModified: "2026-11-06",
+    lastModified: "2026-12-29",
     title: "AI × Growth / AI × Support | AIマーケティング・AIエージェント導入支援 | GAMI",
     description:
       "AIマーケティング、AIライティング、SEO記事作成、AIエージェント導入支援、問い合わせ対応、AI検索対策を、発信と対応を軽くする導入アプローチとして整理します。",
@@ -815,8 +815,10 @@ export const pageSeoByPath = {
       },
       {
         title: "問い合わせ対応・営業下書きをAIエージェント化する",
-        body:
+        paragraphs: [
           "AIエージェント導入支援は独立した料金商品ではなく、発信・対応業務の中でAIに任せる範囲、レビュー、停止条件を決めるアプローチとして扱います。",
+          salesFollowUpExample,
+        ],
         items: [
           "問い合わせ一次整理、営業メール、FAQ回答の下書き化",
           "社外送信や公開前に人間が確認する条件の設計",

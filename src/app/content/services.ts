@@ -1,4 +1,4 @@
-import { serviceSummaries } from "./serviceSummaries.js";
+import { salesFollowUpExample, serviceSummaries } from "./serviceSummaries.js";
 
 export type ServiceSlug =
   | "ai-implementation"
@@ -714,9 +714,9 @@ export const services: ServiceContent[] = [
       },
       {
         title: "AIサポートを人間との協業で仕上げる",
-        description: `現状はAI単独で100点には届かないため、問い合わせ対応、社内ヘルプ、文章作成の下書きと一次整理をAI、人間が最終判断と品質調整を担う体制を前提にします。ブランドの温度感、言葉の強弱、出してはいけない表現など、人間が見るべきポイントを明確にしたうえで分業します。
+        description: `AIに任せる作業と、担当者が確認する項目を一緒に決めます。
 
-この分担を決めることで、品質を保ちながら継続作業の負担を軽くできます。AIに全部任せるのではなく、人間が見る場所を明確にし、実際に回るチーム運用へ落とし込みます。`,
+${salesFollowUpExample}`,
       },
     ],
     flow: {

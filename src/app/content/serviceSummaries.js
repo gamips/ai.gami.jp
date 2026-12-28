@@ -62,3 +62,6 @@ export const serviceSummaries = {
     ],
   },
 };
+
+export const salesFollowUpExample =
+  "たとえば、AIが商談のメモをもとにお礼メールの下書きを作ります。担当者は次回の打ち合わせ日時や、送ると約束した資料の名前を確かめてから送信します。";
