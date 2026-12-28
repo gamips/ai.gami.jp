@@ -360,14 +360,14 @@ export function ServiceDetail() {
                       </div>
 
                       <div className={`${isRightAligned ? "order-1 lg:order-2 lg:pl-4 xl:pl-8" : "order-1 lg:order-1 lg:pr-4 xl:pr-8"}`}>
-                        <div className="relative mb-10 pt-6 md:mb-12 md:pt-8">
-                          <div className="pointer-events-none absolute -left-24 -top-14 z-10 flex h-32 w-32 items-center justify-center md:-left-32 md:-top-[4.5rem] md:h-40 md:w-40">
+                        <div className="relative mb-10 md:mb-12 xl:pt-8">
+                          <div className="pointer-events-none relative mb-6 flex h-24 w-24 items-center justify-center xl:absolute xl:-left-32 xl:-top-[4.5rem] xl:z-10 xl:mb-0 xl:h-40 xl:w-40">
                             <div className="absolute inset-0 rounded-full border border-dashed border-cyan-500/50 animate-spin [animation-duration:18s]" />
                             <div className="relative flex flex-col items-center justify-center">
-                              <span className="mb-2 text-[0.6rem] md:text-xs font-bold tracking-[0.26em] text-cyan-500">
+                              <span className="mb-1 text-[0.6rem] font-bold tracking-[0.26em] text-cyan-500 xl:mb-2 xl:text-xs">
                                 FEATURE
                               </span>
-                              <span className="text-5xl md:text-6xl font-bold tracking-tight text-cyan-500">
+                              <span className="text-3xl font-bold tracking-tight text-cyan-500 xl:text-6xl">
                                 {String(index + 1).padStart(2, "0")}
                               </span>
                             </div>
